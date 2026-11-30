@@ -1,0 +1,3 @@
+descrevendo a funcionalidade:
+aqui estou adicionando a funcionalidade de relatorio 
+vou envia-lá para a branch feature/relatorio
